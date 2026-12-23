@@ -36,8 +36,9 @@
 <section class="hero">
   <div class="art" data-scene="hero" role="img" aria-label="A round arcaded tower turning slowly while blocks fly in to finish it"></div>
   <div class="say">
-    <h1>If you’re into engineering, AI, ML, and designing, building and shipping real products at scale, at crazy speed, we’ll get along.</h1>
-    <p>I’m an AI ML engineer. I’ve built and worked on multi-agent systems, image and video tools, realtime voice AI, diffusion models, and search.</p>
+    <h1>Harshith Reddy Aenugu <span>AI ML Engineer</span></h1>
+    <p class="pitch">If you’re into engineering, AI, ML, and designing, building and shipping real products at scale, at crazy speed, we’ll get along.</p>
+    <p>I’ve built and worked on multi-agent systems, image and video tools, realtime voice AI, diffusion models, and search.</p>
     <p class="go"><a class="pill" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2aJ2OA-etmZLuK5A3TR5YaUI1DG-jUQpwQylri7R_llPCUCDbm9ugW9Ziyryx5KN-eB-9ZuSsh" target="_blank" rel="noopener">Let’s talk</a></p>
   </div>
 </section>
@@ -65,20 +66,39 @@
   </div>
 </section>
 
-<section class="school" aria-label="How the agents hand work to each other">
-  <div class="flow">
-    <div class="art" data-scene="school" role="img" aria-label="A marble run. The request rolls down arrows from one agent’s station to the next"></div>
-    <svg class="arrows" aria-hidden="true"></svg>
-    <ol>
-      <li><h3>Supervisor</h3><p>Reads the request, breaks it into steps and hands each one to a specialist.</p></li>
-      <li><h3>Research</h3><p>Finds out what the audience cares about.</p></li>
-      <li><h3>Ideas</h3><p>Thinks through the options and picks the best one.</p></li>
-      <li><h3>Content</h3><p>Makes it: script, pictures, video and sound.</p></li>
-      <li><h3>Publishing</h3><p>Posts it at the right time and place.</p></li>
-      <li><h3>Post management</h3><p>Stays with the crowd and answers the comments.</p></li>
-    </ol>
+<section class="depth" id="depth">
+  <div class="wrap">
+    <h2>What I worked on</h2>
+    <div class="part"><h3>Agents</h3><ul>
+      <li><b>Image agent</b>This was my main area. It takes a brief and carries it from first idea to finished ad.</li>
+      <li><b>Other specialists</b>I built the first article agent and the one that turns competitors’ ads into ideas, and worked on the video agent.</li>
+      <li><b>Skills</b>An agent opens the right playbook for each job, whether that’s a product shoot, a marketplace page or a billboard.</li>
+      <li><b>Reading files</b>They can work from PDFs, Word files, spreadsheets and scanned pages.</li>
+      <li><b>Following along</b>When someone changes a design by hand, the agent knows and carries on from there.</li>
+    </ul></div>
+    <div class="part"><h3>Images</h3><ul>
+      <li><b>Edits that stay put</b>Mark one area and only that area changes. The rest of the picture stays as it was.</li>
+      <li><b>Any shape</b>One design can become a square post or a very wide banner without looking stretched.</li>
+      <li><b>The right model</b>Each job goes to the model that handles it best, and models can be swapped as better ones arrive.</li>
+      <li><b>Quality check</b>A second model looks at the logo, the text, the product and anything that shouldn’t be there, then says keep, fix or redo.</li>
+      <li><b>Cut-outs</b>Products come out on a clean, transparent background.</li>
+    </ul></div>
+    <div class="part"><h3>Video</h3><ul>
+      <li><b>Step by step</b>Concept, characters, key frames, then clips, so people can change direction at any point.</li>
+      <li><b>Small fixes</b>One clip can be edited without making the whole video again.</li>
+    </ul></div>
+    <div class="part"><h3>Articles</h3><ul>
+      <li><b>Writing</b>Blogs and press releases are written, edited and saved version by version.</li>
+      <li><b>Checks first</b>Every version is scored on search, trust and the client’s own writing rules. It has to pass before anyone is asked to approve it.</li>
+      <li><b>Real keywords</b>They come from actual search data, not from the model’s guess.</li>
+    </ul></div>
+    <div class="part"><h3>Approval and print</h3><ul>
+      <li><b>Safe approvals</b>An approval belongs to one exact version. Change the design and it needs approving again.</li>
+      <li><b>Print-ready files</b>Print PDFs with the right colours and crop marks, plus Illustrator and layered Photoshop files.</li>
+      <li><b>Very large sizes</b>Posters and hoardings export at up to 600 DPI.</li>
+      <li><b>The screens too</b>I also built the interface for much of this, including print export, the article editor and the resize tools.</li>
+    </ul></div>
   </div>
-  <p class="note">Every agent works from the same memory, brand data and MCP tools. This is a simplified look at the framework running one job.</p>
 </section>
 
 <section class="layers">
@@ -97,17 +117,15 @@
 </section>
 
 <section class="voice" id="revyn">
-  <div class="art" data-scene="voice" role="img" aria-label="A field of pillars rising and falling like sound"></div>
+  <div class="art" data-scene="voice" role="img" aria-label="A sales rep in a headset and a buyer made of moving slices, talking in turns with sound travelling between them"></div>
   <div class="wrap">
     <div class="say">
       <h2 class="role">Founding Engineer, Revyn</h2>
-      <p>Revyn is realtime voice AI for sales teams. Reps practise live calls with an AI buyer before they speak to a real one.</p>
-      <p>I built the call simulator on Pipecat over WebRTC, with Gemini Live as a selectable voice. It can speak Hinglish, and a dropped session can resume.</p>
-      <p>I also built its CRM connectors and the pre-call briefs, which use live web research.</p>
+      <p>Revyn is realtime voice AI for sales teams. Reps practise live calls with a buyer built on prospect data before they speak to a real one.</p>
+      <p>I worked on the live voice calls. The buyer talks back in real time, speaks Hinglish, gets distracted, and hangs up if the pitch is weak. If the line drops, the call carries on where it left off.</p>
+      <p>I also worked on the company research in the pre-call briefs, with recent news, competitors and likely objections, and the connections that bring in leads from a team’s CRM.</p>
       <p class="go"><a class="pill light" href="https://revyn.in">Visit Revyn</a></p>
     </div>
-    <div class="knows"><p>A buyer who has read the seller’s private notes isn’t much practice. So the AI only gets what a real buyer would know.</p>
-      <ul><li>Product page</li><li>Public pricing</li><li class="no"><del>Lowest discount</del><span class="sr"> (hidden)</span></li><li class="no"><del>Internal notes</del><span class="sr"> (hidden)</span></li></ul></div>
   </div>
 </section>
 
@@ -137,6 +155,14 @@
   </div>
 </section>
 
+<section class="edu" id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <div><h3>VIT Vellore</h3><p>B.Tech, Computer Science and Engineering</p></div>
+    <time>2022 to 2026</time>
+  </div>
+</section>
+
 <section class="exp" id="experience">
   <div class="wrap">
     <h2>Experience</h2>
@@ -144,7 +170,6 @@
       <li style="--i:0"><h3>Zocket</h3><p>AI ML Engineer</p><time>Dec 2025 to Oct 2026</time></li>
       <li style="--i:1"><h3>Samsung R&amp;D</h3><p>Machine Learning Intern, Bangalore</p><time>Sep 2024 to May 2025</time></li>
       <li style="--i:2"><h3>Astute</h3><p>GenAI and Machine Learning Engineer</p><time>Feb 2024 to Aug 2024</time></li>
-      <li style="--i:3"><h3>VIT Vellore</h3><p>B.Tech, Computer Science and Engineering</p><time>2022 to 2026</time></li>
     </ol>
   </div>
 </section>
