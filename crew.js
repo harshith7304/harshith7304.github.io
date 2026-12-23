@@ -71,7 +71,7 @@ function crewLayout() {
   at($('#k-you'), 0, 0); at($('#k-reply'), wide ? 0 : 76, wide ? 74 : 66);
   $('#k-board').style.display = wide ? '' : 'none';
   at($('#k-board'), Math.min(W - 188, W / 2 + 190), 52);
-  $('#k-base').innerHTML = ['Shared memory', 'Brand data', 'Tools'].map((n, i) => {
+  $('#k-base').innerHTML = ['Persistent memory', 'Brand data', 'MCP tools'].map((n, i) => {
     const w = (W - 16) / 3;
     return `<rect x="${i * (w + 8)}" y="${H - 58}" width="${w}" height="56" rx="8" fill="${['#ffc52e', '#a8d4ff', '#ffb8d2'][i]}"/>${label(i * (w + 8) + w / 2, H - 24, W < 440 && !i ? 'Memory' : n, INK, W < 440 ? 14 : 17, 'text-anchor="middle"')}`;
   }).join('');

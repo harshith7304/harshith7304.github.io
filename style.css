@@ -53,7 +53,10 @@ button[aria-pressed=true] { background: var(--ink); color: #fff; }
 .brandos h2 { color: var(--pink); }
 .lede { align-items: start; }
 .lede .say { margin: 0; }
-.crew { margin: clamp(44px, 6vw, 80px) 0 0; }
+.crew { margin: clamp(36px, 4.5vw, 60px) 0 0; }
+.did { list-style: none; margin: clamp(48px, 6vw, 84px) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 4vw, 52px) clamp(36px, 6vw, 88px); }
+.did h3 { font-size: clamp(1.5rem, 2.5vw, 2.1rem); color: var(--sun); margin: 0 0 12px; }
+.did p { margin: 0; max-width: 54ch; }
 #crew { display: block; width: 100%; overflow: hidden; }
 #crew text { font-family: "Schibsted Grotesk", system-ui, sans-serif; }
 .crew figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; margin-top: 20px; }
@@ -140,7 +143,7 @@ footer { background: var(--ink); color: var(--pink); padding-top: clamp(56px, 8v
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 40px); }
   .wide { display: none; }
-  .cols, .layers { grid-template-columns: minmax(0, 1fr); }
+  .cols, .layers, .did { grid-template-columns: minmax(0, 1fr); }
   .lead { font-size: 1.125rem; }
   #stage { width: min(440px, 100% - 16px); max-height: none; min-height: 0; }
   @media (min-width: 561px) { #stage { width: calc(100% - 24px); } }

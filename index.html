@@ -59,15 +59,21 @@
     <h2>BrandOS</h2>
     <p class="meta">AI ML Engineer, Zocket</p>
     <div class="cols lede">
-      <p class="say">Agencies and marketing teams run whole campaigns by talking to it. I built the AI system behind it.</p>
+      <p class="say">I built the agent framework behind BrandOS, and kept upgrading it as AI moved forward.</p>
       <div>
-        <p>I designed the multi-agent architecture in LangGraph. A supervisor hands work to specialist agents, and they all share the same memory, brand data and tools, so everyone works from one brief.</p>
+        <p>BrandOS lets agencies and marketing teams run campaigns through conversation. My work was the AI underneath: the agents, the models they run on, and the evals that decided which models got in.</p>
         <p class="links"><a href="https://app.zocket.com">See the product</a></p>
       </div>
     </div>
+    <ul class="did">
+      <li><h3>Agent framework</h3><p>I designed the multi-agent architecture in LangGraph. A supervisor hands each step to a specialist agent. I gave them persistent memory, brand data and MCP tools, so they all work from the same brief.</p></li>
+      <li><h3>Model evals</h3><p>I ran evals on language models, image diffusion models and video models. I compared them on quality, latency and cost, then chose the right one for each task.</p></li>
+      <li><h3>Keeping up with AI</h3><p>I followed new models and new ways of building agents as they came out. When models gained new abilities, I updated the agent framework to use them.</p></li>
+      <li><h3>Image and video generation</h3><p>I built the production workflows across several AI providers, covering generation, editing, variations, resizing and print export.</p></li>
+    </ul>
     <figure class="crew">
-      <svg id="crew" role="img" aria-label="A supervisor agent receives the request to plan a monsoon chai campaign. It sends the brief to five specialist agents in turn. Research finds what people like, Ideas picks a reel, Content makes it, Publishing posts it and Post management answers comments. All of them draw on shared memory, brand data and tools."></svg>
-      <figcaption>A simplified look at how the agents pass work along. <button class="pause" type="button">Pause</button></figcaption>
+      <svg id="crew" role="img" aria-label="A supervisor agent receives the request to plan a monsoon chai campaign. It sends the brief to five specialist agents in turn. Research finds what people like, Ideas picks a reel, Content makes it, Publishing posts it and Post management answers comments. All of them draw on persistent memory, brand data and MCP tools."></svg>
+      <figcaption>A simplified look at the framework running one job. <button class="pause" type="button">Pause</button></figcaption>
     </figure>
     <div class="cols layers">
       <div class="scene" id="scene">
@@ -96,7 +102,6 @@
         <h3>Flat picture in, editable layers out</h3>
         <p>A finished ad is usually one flat image, so changing a word means starting again. I built a pipeline that takes it apart into text, logo, subject and background, ready to edit and reuse.</p>
         <p>It combines OCR, segmentation, CNN-based font recognition and inpainting.</p>
-        <p>I also built BrandOS’s image and video workflows across AI providers. For each task I compared models on quality, latency and cost before choosing one.</p>
       </div>
     </div>
   </div>
